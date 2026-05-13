@@ -1,0 +1,46 @@
+# Harvard CS50x - Introduction to Computer Science
+
+My solutions to Harvard University's CS50 course problem sets (2026).
+
+## About CS50
+
+CS50 is Harvard's introduction to computer science and programming. The course covers fundamental concepts in computer science including algorithms, data structures, software engineering, and web development.
+
+## Problem Sets Included
+
+### Week 1: C Programming Basics
+- **mario-more** - Pyramid printing using nested loops
+- **cash** - Greedy algorithm for making change
+- **credit** - Credit card validation (Luhn's algorithm)
+
+### Week 2: Arrays & Cryptography
+- **scrabble** - Calculate word scores
+- **readability** - Text readability analysis (Coleman-Liau index)
+- **caesar** - Caesar cipher encryption
+- **substitution** - Substitution cipher encryption
+
+### Week 3: Algorithms
+- **plurality** - Simple voting system
+- **runoff** - Ranked-choice voting
+- **tideman** - Condorcet method voting with graph algorithms
+
+### Week 4: Memory Management
+- **filter-more** - Image filtering with edge detection
+- **recover** - JPEG recovery from memory card
+
+### Week 5: Data Structures
+- **inheritance** - Genetic inheritance simulation
+- **speller** - Spell checker using hash tables
+
+### Week 6: Python
+- **dna** - DNA sequence identification
+
+## Skills Demonstrated
+
+- **Languages:** C, Python
+- **Concepts:** Algorithms, Data Structures, Memory Management, Cryptography
+- **Techniques:** Hash Tables, Sorting, Searching, File I/O, String Manipulation
+---
+
+**Course:** [CS50x 2026](https://cs50.harvard.edu/x/)  
+**Institution:** Harvard University
